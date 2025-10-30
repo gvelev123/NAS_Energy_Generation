@@ -23,6 +23,59 @@ def ignore_warnings(f):
     return inner
 
 class Data_Preprocessing():
+    """
+    A class facilitating the import and the preprocessing of energy time series. The latter are split into sequences, rescaled and 
+    saved in pytorch dataloaders in a format suitable for all 13 forecasting techniques implemented in the NAS study.
+
+    Parameters:
+    ----------
+    
+    Attributes:
+    ----------
+    nr_timesteps : list
+        A list containing the prediction horizon settings included in the empirical research.
+    nr_datapoints : list
+        A list containing the number of all timesteps for the 17 train-test/validation subsets corresponding to each forecasting setting.
+    nr_splits : list
+        The corresponding number of splits calculated in such a way to avoid an overlap with the first two subsets of the 
+        longest forecasting setting, i.e., 192 hours. The need to avoid overlap results from testing NAS on the first two train-validation subset pairs for all
+        forecasting settings.
+    nr_datapoints_train : list
+        The number of train timesteps per forecasting setting.
+    nr_datapoints_test : list
+        The number of test timesteps per forecasting setting.
+    eu_energy_frame : pd.DataFrame
+        The dataframe object, in which the NAS transfer learning time series are stored after importing the data.
+    eu_total_load_frame : pd.DataFrame
+        The dataframe object, in which the NAS train time series are stored after importing the data.
+    
+
+    Methods
+    -------
+    set_transfer_learn_data(transfer_learn_frame):
+        Save the merged time series into the self.eu_energy_frame dataframe object.
+    set_train_data(train_frame):
+        Save the merged time series into the self.eu_total_load_frame dataframe object.
+    merge_transfer_learn_data():
+        Import and merge the EU energy time series containing, among others, also renewable data types.
+    merge_train_data():
+        Import and merge the EU energy time series containing the total supplier generation.
+    create_timestep_frames():
+        Create and saves the pandas dataframe with all train-validation/test subsets per forecasting setting.
+    get_timestamp_data(df):
+        Extracts time covariates from the original time series dates.
+    get_TrainTest_splits(data,train_size,test_set_names):
+        Generates all possible train and test subsets based on the test subset names provided
+        as an argument to the function. 
+    create_dataloader(current_subset,current_timestamps_subset,seq_len,pred_len,batch_size):
+        Creates a pytorch dataloader for a single dataset after splitting it into input and output sequences, among others.
+    create_timesteps_dataloaders():
+        For all forecasting settings, this function splits the original time series into multiple chunks of train and test subsets suitable for walk-forward
+        validation, rescales the subsets, stores them in a dictionary and saves them in the EU_Time_Series folder. To facilitate that, the function
+        calls the functions get_TrainTest_splits and create_dataloader.
+
+    """
+
     def __init__(self):
         self.nr_timesteps=[48,96,192]
         self.nr_datapoints=[9984,11500,13956]
@@ -34,6 +87,7 @@ class Data_Preprocessing():
         #Placeholder for energy (transfer learn) and total load (train) time series datasets: 
         self.eu_energy_frame=None
         self.eu_total_load_frame=None
+
 
     def set_transfer_learn_data(self,transfer_learn_frame):
         self.eu_energy_frame=transfer_learn_frame
@@ -267,6 +321,7 @@ class Data_Preprocessing():
         return train_test_splits
 
     
+
     def create_dataloader(self,current_subset,
                       current_timestamps_subset,
                       seq_len,pred_len,
@@ -299,7 +354,7 @@ class Data_Preprocessing():
         current_dataloader=torch.utils.data.DataLoader(inputs_for_dataloader,batch_size=batch_size,shuffle=False)
     
         return current_dataloader
-
+                 
 
     def create_timesteps_dataloaders(self):
 
