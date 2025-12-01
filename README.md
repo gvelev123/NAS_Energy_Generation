@@ -22,7 +22,7 @@ The Figure below exemplies the patterns in total energy production time series i
 - The Reinforcement Learning agent, i.e., Actor-Critic (AC) controller, trained with our novel reward signal (WV-GED) traverses more diverse search space regions in comparison to AC trained with an an entropy-based baseline, thereby effectively mitigating local optimum points encountered during NAS:<br>
 ![Alt text](Results_Visualization/Images/Explored_Search_Space.PNG)
 
-- The best performing ensemble of NAS models consists of MTSMixer blocks only, and makes use of novel composite nonlinearities. The Figure below visualizes key elements of the explored search space under both reward signal formulations:<br>
+- The best performing ensemble of NAS models consists of MTSMixer blocks only, and makes use of novel composite nonlinearities. The Figure below visualizes key elements-time series blocks and (composite) activations-of the explored search space under both reward signal formulations. Figures a) and c) and related to our NAS approach, whereas Figures b) and d) are associated with entropy-based NAS:<br>
 ![Alt text](Results_Visualization/Images/Explored_Search_Space_Components_1.PNG)
 ![Alt text](Results_Visualization/Images/Explored_Search_Space_Components_2.PNG)
 
@@ -34,27 +34,26 @@ The Figure below exemplies the patterns in total energy production time series i
 ## **Reproducibility**
 1. Install requirements. ```pip install -r requirements.txt```
 
-2. Data Preprocessing: , application of the 14 causal discovery techniques included in our study and evaluation of inferred graphs: you can use the notebook ```Causal_Graph_Inference_and_Evaluation.ipynb``` in the folder  ```./Src/```. The notebook shows how to define the values for the experimental factors of the synthetic data generating process, and how to run and evaluate the models on a demo-version of the simulation (smaller proportion of the simulated datasets). Since the pickle-files containing the simulated datasets, the evaluations and the pandas dataframe containing all results exceed the allowed 25 MB size on github, we provide you with a gdrive link, which you can use in order to download all results files: https://drive.google.com/drive/folders/1UOlMKeqokCwFhF1AkyeMdAKLtE46JfXa?usp=drive_link. So that you are able to reproduce the evaluation of the results, and the visualizations (3. step below), you should save the downloaded files in the folder ```./Performance_Evaluation_Framework/Results/```.
+2. Data Preprocessing: .
 
-3. Generation of visualizations included in the results section of the study:
-you can use the notebook ```Large_Scale_Sensitivity_Analysis.ipynb``` in the folder  ```./Src/```. The class for generating the visualizations is in the folder  ```./Performance_Evaluation_Framework/Results/Results_Visualization/```.
+3. Generation of visualizations included in our study: .
 
 
 ## **Acknowledgements**
 
 We appreciate the following github repositories very much for the valuable code base:
 
-gCastle: https://github.com/huawei-noah/trustworthyAI/tree/master/gcastle
+MTSMixer: https://github.com/plumprc/MTS-Mixers
 
-DAGMA: https://github.com/kevinsbello/dagma/blob/main/README.md
+Basisformer: https://github.com/nzl5116190/Basisformer
 
-DAS (DoDiscover): https://github.com/py-why/dodiscover
+DLinear: https://github.com/cure-lab/LTSF-Linear
 
-NoTears: https://github.com/xunzheng/notears
+PatchTST: https://github.com/yuqinie98/PatchTST
 
-NoCurl: https://github.com/fishmoon1234/DAG-NoCurl
+DRAGON-NAS: https://github.com/JulieKeisler/DRAGON
 
-R2-SortnRegress (CausalDisco): https://github.com/CausalDisco/CausalDisco
+AutoGluon-NAS: https://github.com/autogluon/autogluon 
 
 
 ## **Contact**
