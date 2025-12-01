@@ -65,7 +65,7 @@ If you have any questions or concerns, please contact us: velegeor@hu-berlin.de,
 If you find this repo useful in your research, please consider citing our paper as follows:
 
 ```
-@article{VelevLessmann-2024-CausalDiscovery,
+@article{VelevLessmann_2025_NAS_EGF,
   title     = {Neural Architecture Search for Global Multi-Step Forecasting of Energy Production Time Series},
   author    = Velev, Georg and
               Lessmann, Stefan},
