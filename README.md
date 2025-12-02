@@ -24,7 +24,7 @@ The Figure below exemplies the patterns in total energy production time series i
 ![Alt text](Results_Visualization/Images/Explored_Search_Space_Components_1.PNG)
 ![Alt text](Results_Visualization/Images/Explored_Search_Space_Components_2.PNG)
 
-- The evaluation of our approach takes into account 4 predictive error criteria, as well as a metric quantifying runtime efficiency, i.e., the toal number of minutes necessary for each model to complete the training and inference phases. We intergrate the individual evaluation metrics using TOPSIS with different preference schemes. The figure below shos that our NAS approach achieves the best aggregated rank, reflecting its advantages concerning predictive accuracy and runtime efficiency in comparison to 12 baselines approaches:<br>
+- The final evaluation of our approach takes into account 4 predictive error criteria, as well as a metric quantifying runtime efficiency, i.e., the toal number of minutes necessary for each model to complete the training and inference phases. We intergrate the individual evaluation metrics using TOPSIS with different preference schemes. The figure below shos that our NAS approach achieves the best aggregated rank, reflecting its advantages concerning predictive accuracy and runtime efficiency in comparison to 12 baselines approaches:<br>
 ![Alt text](Results_Visualization/Images/MCDM_PredictiveError_RuntimeEfficiency_Evaluation.PNG)
 
 
