@@ -3,7 +3,7 @@
 This is the official github repository for the paper "Neural Architecture Search for Global Multi-Step Forecasting of Energy Production Time Series".
 
 ## **Contributions**
-Our paper delivers three contributions to the literature of global, multi-step energy prediction and neural architecture search (NAS) for time series forecasting:  <br>
+Our study, which lies at intersection of  the two fields global, multi-step energy prediction and neural architecture search (NAS) for time series forecasting, delivers three contributions to the literature:  <br>
 - we design of a novel macro NAS search space consisting of efficient network components selected to capture
 the complex temporal patterns inherent in energy-related time series, e.g., local
 semantic information of the input sequences, multiple trend and periodic com-
