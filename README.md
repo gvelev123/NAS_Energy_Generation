@@ -32,7 +32,7 @@ The Figure below exemplies the patterns in total energy production time series i
 ## **Reproducibility**
 1. Install requirements. ```pip install -r requirements.txt```
 
-2. To import the data, and run all models, execute the notebook ```Run_Models.ipynb``` in the folder  ```./Src/```.
+2. To import the data and run all models, execute the cells in the notebook ```Run_Models.ipynb``` in the folder  ```./Src/```.
 
 
 ## **Acknowledgements**
