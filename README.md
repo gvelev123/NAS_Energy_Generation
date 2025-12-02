@@ -6,10 +6,8 @@ This is the official github repository for the paper "Neural Architecture Search
 Our study, which lies at intersection of global, multi-step energy prediction and neural architecture search (NAS) for time series forecasting, delivers three contributions:  <br>
 - we design of a novel macro NAS search space consisting of efficient network components selected to capture
 the complex temporal patterns inherent in energy-related time series, e.g., local
-semantic information of the input sequences, multiple trend and periodic com-
-ponents, etc. 
-- we formulate of a novel reward
-signal optimized during NAS, which accounts for challenges related to both
+semantic information of the input sequences, multiple trend and periodic components, etc. 
+- we formulate of a novel reward signal optimized during NAS, which accounts for challenges related to both
 performance generalization in the energy domain and the maximal exploration of
 different regions of the search space. 
 - in an empirical context, we demonstrate that our NAS approach outperforms state-of-the-art transformer architectures and pre-trained models in both computational efficiency and predictive accuracy on multiple energy production-related datasets across 15 out-of-time test subsets. <br>
