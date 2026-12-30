@@ -13,7 +13,7 @@ different regions of the search space.
 - in an empirical context, we demonstrate that our NAS approach outperforms state-of-the-art transformer architectures and pre-trained models in both computational efficiency and predictive accuracy on multiple energy production-related datasets across 15 out-of-time test subsets. <br>
 
 The Figure below exemplies the patterns in total energy production time series in three EU countries:
-![Alt text](Visualization/Images/EGExamples.png)
+![Alt text](Visualization/Images/EGExamples.JPG)
 
 
 ## **Key Results**
