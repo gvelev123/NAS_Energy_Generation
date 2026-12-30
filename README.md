@@ -23,8 +23,8 @@ The Figure below exemplies the patterns in total energy production time series i
 - The best performing ensemble of NAS models consists of Mixer-based blocks, and makes use of novel composite nonlinearities. The Figure below visualizes key elements-time series blocks and (composite) activations-of the explored search space under both reward signal formulations. Figures a) and c) are related to our NAS approach, whereas Figures b) and d) are associated with entropy-based NAS:<br>
 ![Alt text](Visualization/Images/Search_Space_Components_Detail.JPG)
 
-- The final evaluation of our approach takes into account 4 predictive error criteria, as well as a metric quantifying runtime efficiency, i.e., the toal number of minutes necessary for each model to complete the training and inference phases. We intergrate the individual evaluation metrics using TOPSIS with different preference schemes. The figure below shos that our NAS approach achieves the best aggregated rank, reflecting its advantages concerning predictive accuracy and runtime efficiency in comparison to 12 baselines approaches:<br>
-![Alt text](Visualization/Images/MCDM_PredictiveError_RuntimeEfficiency_Evaluation.PNG)
+- The final evaluation of our approach takes into account 4 predictive error criteria quantifying different aspects of predictive performance, as well as a metric quantifying runtime efficiency, i.e., the toal number of minutes necessary for each model to complete the training and inference phases. The figure below shos that our NAS approach achieves the performance in temrs of each predictive error metrics and also a favourable trade-off between forecasting performance and computational efficiency by ranking on fifth spot in terms of the latter:<br>
+![Alt text](Visualization/Images/Performance_Overview.JPG)
 
 
 
@@ -60,7 +60,7 @@ If you have any questions or concerns, please contact us: velegeor@hu-berlin.de,
 If you find this repo useful in your research, please consider citing our paper as follows:
 
 ```
-@article{VelevLessmann_2025_NAS_EGF,
+@article{VelevLessmann_2026_NAS_EGF,
   title     = {Neural Architecture Search for Global Multi-Step Forecasting of Energy Production Time Series},
   author    = Velev, Georg and
               Lessmann, Stefan},
